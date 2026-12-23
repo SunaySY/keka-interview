@@ -22,3 +22,15 @@ class EmployeeRepo:
             (i for i in self._items.values() if i["name"].casefold() == wanted),
             None,
         )
+
+    def find_by_id(self, employeeId: str) -> dict | None:
+        wanted = employeeId.casefold()
+        return next(
+            (i for i in self._items.values() if i["employeeId"].casefold()==wanted),
+            None
+        )
+
+    def check_days(self, days:int):
+        return next(
+            (i for i in self._items.values() if self.find_by_id(i["employeeId"])),
+        )

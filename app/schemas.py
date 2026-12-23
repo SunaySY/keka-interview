@@ -27,3 +27,4 @@ class LeaveApproved(BaseModel):
 class Error(BaseModel):
     error: str
     reason: str
+
