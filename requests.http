@@ -1,0 +1,15 @@
+### create (201, then 409 if repeated)
+POST http://127.0.0.1:8000/leaves
+Content-Type: application/json
+
+{ "employeeId": "emp-101", "days": 2, "reason": "Family function" }
+
+### invalid input (400)
+POST http://127.0.0.1:8000/items
+Content-Type: application/json
+
+{"name": " ", "quantity": 0}
+
+### fetch (200)
+
+### missing (404)
